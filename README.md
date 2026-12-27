@@ -1,16 +1,14 @@
 <div align="center">
 
-<img src="avatar.png" width="84" alt="MC monogram" />
-
 <img src="profile.svg" width="100%" alt="Mahesh Chowdary Palacharla · Software and visual storytelling" />
 
-[Explore MC Pulse](https://mahesh-mc9.github.io/mc-pulse/welcome/) &nbsp; · &nbsp; [Try the demo](https://mahesh-mc9.github.io/mc-pulse/welcome/demo.html) &nbsp; · &nbsp; [Setup guide](https://mahesh-mc9.github.io/mc-pulse/guide/) &nbsp; · &nbsp; [Browse my repositories](https://github.com/mahesh-mc9?tab=repositories)
+[MC Pulse](https://mahesh-mc9.github.io/mc-pulse/welcome/) &nbsp; · &nbsp; [Live demo](https://mahesh-mc9.github.io/mc-pulse/welcome/demo.html) &nbsp; · &nbsp; [Projects](https://github.com/mahesh-mc9?tab=repositories)
 
 </div>
 
 ## Hi, I’m Mahesh 👋
 
-I build browser tools and Python scripts for everyday tasks. I also run **MC Studios**, where I work on photography, cinematography and post-production. In both kinds of work, I care about what catches your eye first and what you notice next.
+I build tools for everyday decisions. I work with JavaScript and CSS on the web, Python for automation, and a camera in my creative work. I especially enjoy making complex information easy to read on a small screen.
 
 ## Featured project &nbsp; / &nbsp; [MC Pulse](https://github.com/mahesh-mc9/mc-pulse)
 
@@ -20,7 +18,11 @@ How much can I spend after the bills are paid? I built MC Pulse to help answer t
 
 **Try it in a minute.** Open the [practice ledger](https://mahesh-mc9.github.io/mc-pulse/welcome/demo.html), select **All**, then explore **Transactions → Merchants** to see how refunds change spending. The demo uses fictional records and resets on refresh.
 
-For your own records, [download Offline](https://github.com/mahesh-mc9/mc-pulse/releases/download/v1.0.0/MC_Pulse_Offline.html) or [open the browser app](https://mahesh-mc9.github.io/mc-pulse/). Each keeps its own local data. Save a backup before switching.
+For your own records, [download Offline](https://github.com/mahesh-mc9/mc-pulse/releases/latest/download/MC_Pulse_Offline.html) or [open the browser app](https://mahesh-mc9.github.io/mc-pulse/). Each keeps its own local data. Save a backup before switching.
+
+## MC Studios
+
+I work on photography, cinematography and post-production. Editing a film and designing a dashboard have one challenge in common for me. Where will someone look first, and what should they see next?
 
 ## What I’m exploring
 
