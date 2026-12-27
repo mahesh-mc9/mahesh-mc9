@@ -1,8 +1,10 @@
 <div align="center">
 
+<img src="avatar.png" width="84" alt="MC monogram" />
+
 <img src="profile.svg" width="100%" alt="Mahesh Chowdary Palacharla · Software and visual storytelling" />
 
-[Explore MC Pulse](https://mahesh-mc9.github.io/mc-pulse/welcome/) &nbsp; · &nbsp; [Try the demo](https://mahesh-mc9.github.io/mc-pulse/welcome/demo.html) &nbsp; · &nbsp; [Browse my repositories](https://github.com/mahesh-mc9?tab=repositories)
+[Explore MC Pulse](https://mahesh-mc9.github.io/mc-pulse/welcome/) &nbsp; · &nbsp; [Try the demo](https://mahesh-mc9.github.io/mc-pulse/welcome/demo.html) &nbsp; · &nbsp; [Setup guide](https://mahesh-mc9.github.io/mc-pulse/guide/) &nbsp; · &nbsp; [Browse my repositories](https://github.com/mahesh-mc9?tab=repositories)
 
 </div>
 
