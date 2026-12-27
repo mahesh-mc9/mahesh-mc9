@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 310" width="1440" height="310" role="img" aria-label="Mahesh Chowdary Palacharla">
+<defs>
+ <linearGradient id="night" x2="1" y2=".48"><stop stop-color="#071629"/><stop offset=".51" stop-color="#102d48"/><stop offset="1" stop-color="#135565"/></linearGradient>
+ <linearGradient id="tide" x2=".25" y2="1"><stop stop-color="#81ffdf" stop-opacity=".71"/><stop offset=".52" stop-color="#55b8ef" stop-opacity=".02"/><stop offset="1" stop-color="#51cae5" stop-opacity=".5"/></linearGradient>
+ <linearGradient id="wire"><stop stop-color="white" stop-opacity="0"/><stop offset=".7" stop-color="white" stop-opacity=".8"/><stop offset="1" stop-color="#bbffe6" stop-opacity=".2"/></linearGradient>
+ <clipPath id="cut"><rect width="1440" height="310" rx="36"/></clipPath>
+</defs>
+<g clip-path="url(#cut)">
+<rect width="1440" height="310" fill="url(#night)"/>
+<g fill="url(#tide)" stroke="url(#wire)" stroke-width="2">
+<path d="M440 355C810 345 981 -114 1288 77S1590 128 1720 72V370H440Z"/>
+<path d="M520 335C823 135 893 367 1271 114S1566 97 1690 111V386H512Z" opacity=".7"/>
+<path d="M720 342C1017 199 1056 23 1342 132S1635 237 1640 290V350H720Z" opacity=".56"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="76" y="83" font-size="26" fill="#95f7df" letter-spacing="6">MC   /   DEVELOPER + CREATOR</text><text x="72" y="174" font-size="70" font-weight="700" letter-spacing="-2" fill="white">Mahesh Chowdary Palacharla</text><text x="76" y="240" font-size="32" fill="#cce7f4">Browser tools   ·   Python automation   ·   MC Studios</text></g></g></svg>
