@@ -2,7 +2,7 @@
 
 <img src="profile.svg" width="100%" alt="Mahesh Chowdary Palacharla · Browser tools, Python automation and MC Studios" />
 
-[MC Pulse](#mc-pulse) &nbsp; · &nbsp; [Local Job Tracker](#local-job-tracker) &nbsp; · &nbsp; [MC Studios](#mc-studios) &nbsp; · &nbsp; [All repositories ↗](https://github.com/mahesh-mc9?tab=repositories)
+[MC Pulse](#mc-pulse) &nbsp; · &nbsp; [MC Scout](#mc-scout) &nbsp; · &nbsp; [MC Studios](#mc-studios) &nbsp; · &nbsp; [All repositories ↗](https://github.com/mahesh-mc9?tab=repositories)
 
 </div>
 
@@ -26,17 +26,17 @@ MC Pulse turns statements and card activity into a picture of what’s left to s
 
 Each edition keeps its own local data. Save a backup before switching.
 
-## Local Job Tracker
+## MC Scout
 
-**Job search &nbsp; / &nbsp; Python · Excel · Optional Telegram alerts**
+**Job search &nbsp; / &nbsp; Python · Windows · Excel**
 
-I built this to keep a job search and its follow-ups together. Choose roles and locations, then let the tracker collect public LinkedIn listings in a local workbook. It remembers jobs you’ve seen and carries your notes into the next update.
+I built MC Scout to keep job leads and follow-ups together. Search by role and location, save a shortlist, and see which applications have reached interviews. Your library lives on your computer.
 
-[![Sample job tracker workbook with fictional jobs and four peach columns for application notes](workbook.png)](https://github.com/mahesh-mc9/job-tracker#read-your-results)
+[![MC Scout dashboard with fictional jobs and application stages](scout.png)](https://github.com/mahesh-mc9/job-tracker)
 
-**Start small.** Try the included Toronto analyst search, open **All Jobs** and add a reminder in **Notes**. When you’re ready, change the roles and cities in one settings file.
+**Try it in a minute.** Open the [offline demo](https://github.com/mahesh-mc9/job-tracker/releases/latest/download/MC_Scout_Demo.html) in your browser. Select **Jobs → Match résumé**, enter “Python, SQL” and see which listings move up. Refresh to reset the demo.
 
-[First search ↗](https://github.com/mahesh-mc9/job-tracker#your-first-search) &nbsp; · &nbsp; [Download ZIP ↓](https://github.com/mahesh-mc9/job-tracker/archive/refs/heads/main.zip) &nbsp; · &nbsp; [View source](https://github.com/mahesh-mc9/job-tracker)
+[Windows download ↓](https://github.com/mahesh-mc9/job-tracker/releases/latest/download/MC_Scout_Setup.exe) &nbsp; · &nbsp; [First steps](https://github.com/mahesh-mc9/job-tracker/blob/main/docs/SCOUT.md) &nbsp; · &nbsp; [View source](https://github.com/mahesh-mc9/job-tracker)
 
 ## MC Studios
 
@@ -46,4 +46,4 @@ When I’m editing a film, I think about where the viewer’s eye will land afte
 
 ---
 
-**Have an idea or found a rough edge?** Tell me what you were trying to do in [MC Pulse](https://github.com/mahesh-mc9/mc-pulse/issues) or [Local Job Tracker](https://github.com/mahesh-mc9/job-tracker/issues). Please leave personal records and credentials out of screenshots.
+**Have an idea or found a rough edge?** Tell me what you were trying to do in [MC Pulse](https://github.com/mahesh-mc9/mc-pulse/issues) or [MC Scout](https://github.com/mahesh-mc9/job-tracker/issues). Please leave personal records and credentials out of screenshots.
